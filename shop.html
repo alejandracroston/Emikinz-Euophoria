@@ -10,6 +10,7 @@
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Lora:ital,wght@0,400..700;1,400..700&family=Quantico:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+        <link rel="icon" type="image/png" href="Images/FAVICON.png" sizes="32x32">
 
 
         <!-- Bootstrap Setup -->
@@ -27,16 +28,29 @@
 
     <body>
         <!--Navigation-->
-           <nav class="site-navbar">
+        <nav class="navbar navbar-expand-md site-navbar">
             <div class="logo">
-                <a href="Images/logo emikinz-01.png">
-                    <img src="Images/logo emikinz-01.png" alt="Emikinz Euophoria logo" class="logo-icon" width="75" height="">
+                <a class="navbar-brand brand-name" href="index.html">
+                    <img src="Images/logo emikinz-01.png" 
+                    alt="Emikinz Euophoria logo" 
+                    class="navbar-logo">
                     <span class="brand-text">
                         Emikinz Euophoria
                     </span>
                  </a>
+
+                 <button class="navbar-toggler" type="button"
+                 data-toggle="collapse"
+                 data-target="#mainNavbar"
+                 aria-controls="mainNavbar"
+                 aria-expanded="false"
+                 aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+                </button>
                     </div>
-                        <ul class="nav">
+
+                    <div class="collapse navbar-collapse" id="mainNavbar">
+                        <ul class="navbar-nav ml-auto">
                             <li class="nav-item">
                                 <a class="nav-link active" href="index.html">Home</a>
                             </li>
@@ -59,6 +73,7 @@
                     </div>
                 </div> 
             </nav>
+
 
         <!--Shop Introduction Page-->
         <section class="shop-banner">
@@ -95,7 +110,7 @@
                             >
 
                             <div class="shop-card-body">
-                                <p class="product-catgory">Traditional Lei</p>
+                                <p class="product-category">Traditional Lei</p>
                                 <h3>Ti Leaf Maile Lei</h3>
                                 <p class="product-price">$100.00</p>
                                 <p class="product-description">

@@ -1185,7 +1185,7 @@ body {
     box-shadow: 0 0 5px rgba(135, 82, 189, 0.25);
 }
 
-.btn-contact {
+.offset-btn {
     background-color: #c5a3ed;
     color: var(--deep-plum);
     border: none;
@@ -1194,7 +1194,7 @@ body {
     font-weight: bold;
 }
 
-.btn-contact:hover {
+.offset-btn:hover {
     background-color: #a879d6;
     color: #ffffff;
 }
@@ -1447,5 +1447,93 @@ body {
 @media (max-width: 575.98px) {
     .gallery-card img {
         height: 320px;
+    }
+}
+
+/* Adjustments For Pictures */
+.history-photo {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* Adjustments For Gallery Pictures */
+.gallery-card img {
+    display: block;
+    width: 100%;
+    height: 340px;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* Mobile Gallery Photos */
+@media (max-width: 575.98px) {
+    .gallery-card img {
+        height: 320px;
+    }
+}
+
+/*Responsive Navigation Bar */
+.site-navbar {
+    background-color: var(--soft-white);
+    border-bottom: 1px solid var(--border-color);
+    padding: 10px 20px;
+}
+
+.site-navbar .navbar-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0;
+}
+
+.site-navbar .brand-name {
+    color: var(--royal-purple);
+    font-family: "Quantico", sans-serif;
+    font-size: 1.3rem;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.site-navbar .navbar-nav .nav-link {
+    color: var(--body-text);
+    font-family: "Quantico", sans-serif;
+    font-weight: 600;
+    padding: 10px 12px;
+}
+
+.site-navbar .navbar-nav .nav-link:hover,
+.site-navbar .navbar-nav .nav-link.active {
+    color: var(--medium-purple);
+}
+
+/* Hamburger Menu */
+.site-navbar .navbar-toggler {
+    border: 1px solid var(--soft-violet);
+    padding: 7px 10px;
+}
+
+.site-navbar .navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='%23512B81' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+/* Mobile Menu */
+@media (max-width: 767.98px) {
+    .site-navbar {
+        padding: 12px 15px;
+    }
+
+    .site-navbar .navbar-collapse {
+        width: 100%;
+        text-align: center;
+    }
+
+    .site-navbar .navbar-nav {
+        padding-top: 12px;
+    }
+
+    .site-navbar .nav-link {
+        padding: 10px;
     }
 }
